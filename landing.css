@@ -314,17 +314,6 @@ input[type=range]{width:100%;accent-color:var(--accent-bright)}
 .quote figcaption{margin-top:auto;font:500 .78rem var(--font-mono);color:var(--muted)}
 .quote figcaption b{display:block;color:var(--hl);font-size:.95rem;margin-bottom:4px}
 
-/* ---------- Pricing ---------- */
-.price-wrap{display:grid;grid-template-columns:1.3fr .7fr;gap:22px;margin:56px auto 0;max-width:1000px;text-align:left}
-.price{padding:clamp(26px,4vw,44px);--c:var(--metal-hi);--brk-bg:var(--bg);box-shadow:0 30px 60px -40px rgba(127,184,204,.35)}
-.price h3{font:700 clamp(2rem,4vw,2.8rem)/1 var(--font-display);text-transform:uppercase;margin:10px 0 20px}
-.price-n{font:700 2.4rem/1.1 var(--font-display)}
-.price-n small{font:400 .78rem var(--font-mono);color:var(--muted)}
-.price-n--sm{font-size:1.4rem;margin-top:6px}
-.price .ticks{margin:26px 0 30px;columns:2;column-gap:28px}
-.price .ticks li{break-inside:avoid}
-.price-side{display:grid;gap:16px;align-content:start}
-.price-side .datebox{align-items:flex-start;text-align:left;min-width:0}
 
 /* ---------- FAQ ---------- */
 .faq{max-width:860px;margin:48px auto 0;text-align:left;border-top:1px solid var(--line-2)}
@@ -403,7 +392,7 @@ input[type=range]{width:100%;accent-color:var(--accent-bright)}
   .nav .nav-mobile-cta{display:inline-flex;margin-top:20px;padding:16px 26px;color:var(--cta-ink);border-bottom:0;font:700 1rem/1 var(--font-body)}
   .hero-grid{grid-template-columns:1fr;min-height:0}
   .hero-feed{border-left:0;border-top:1px solid var(--line);margin-inline:calc(var(--pad-x) * -1);padding-block:48px}
-  .track-grid,.tabpanel,.proof-grid,.book-grid,.price-wrap,.persona-cols{grid-template-columns:1fr}
+  .track-grid,.tabpanel,.proof-grid,.book-grid,.persona-cols{grid-template-columns:1fr}
   .team-grid{grid-template-columns:repeat(2,1fr)}
   .stat-grid{grid-template-columns:repeat(2,1fr)}
   .stat-feature{grid-column:1/-1}
@@ -421,7 +410,6 @@ input[type=range]{width:100%;accent-color:var(--accent-bright)}
   .timeline::before{left:5px;right:auto;top:0;bottom:0;width:1px;height:auto;background:repeating-linear-gradient(180deg,var(--accent-bright) 0 6px,transparent 6px 12px)}
   .step::before{top:28px;left:-31px}
   .team-grid,.form,.site-footer .footer-grid{grid-template-columns:1fr}
-  .price .ticks{columns:1}
   .story-stats dt{font-size:1.15rem}
   .feed-card:nth-child(even){margin-left:14px}
   .float-chat span{display:none}
